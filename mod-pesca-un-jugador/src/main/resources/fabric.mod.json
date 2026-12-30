@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "pescaauto",
+  "version": "1.0.0",
+  "name": "Pesca Auto (un jugador)",
+  "environment": "client",
+  "entrypoints": { "client": ["com.felipe.pesca.PescaAuto"] },
+  "mixins": ["pescaauto.mixins.json"],
+  "depends": { "minecraft": "~26.2", "fabricloader": ">=0.19.3", "fabric-api": "*", "java": ">=25" }
+}
